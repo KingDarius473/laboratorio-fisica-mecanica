@@ -38,6 +38,25 @@ Son 12 laboratorios con 97 montajes, 174 ejercicios y 63 prácticas. En cada uno
 
 Próximamente: elasticidad, equilibrio, hidrostática e hidrodinámica.
 
+## Exámenes pasados
+
+Exámenes de Física Mecánica (antes Física I) de la ESPOL que ya se tomaron, para practicar:
+
+| Fecha | Evaluación | Incluye solución |
+|---|---|---|
+| [13 de septiembre de 2017](examenes-pasados/2017-09-13-tercera-evaluacion.pdf) | Tercera | Sí |
+| [29 de enero de 2020](examenes-pasados/2020-01-29-segunda-evaluacion.pdf) | Segunda | No |
+| [24 de enero de 2024](examenes-pasados/2024-01-24-segunda-evaluacion.pdf) | Segunda | No |
+| [3 de julio de 2024](examenes-pasados/2024-07-03-primera-evaluacion.pdf) | Primera | No |
+| [28 de agosto de 2024](examenes-pasados/2024-08-28-segunda-evaluacion.pdf) | Segunda | No |
+| [20 de noviembre de 2024](examenes-pasados/2024-11-20-primera-evaluacion.pdf) | Primera | No |
+| [22 de enero de 2025](examenes-pasados/2025-01-22-segunda-evaluacion.pdf) | Segunda | No |
+| [5 de febrero de 2025](examenes-pasados/2025-02-05-tercera-evaluacion.pdf) | Tercera | No |
+| [2 de julio de 2025](examenes-pasados/2025-07-02-primera-evaluacion.pdf) | Primera | No |
+| [27 de agosto de 2025](examenes-pasados/2025-08-27-segunda-evaluacion.pdf) | Segunda | Sí |
+
+Pertenecen a la ESPOL y a sus autores. Se comparten solo para estudiar.
+
 ## Capturas
 
 | | |
@@ -67,4 +86,4 @@ Jean Carlos Espinoza Vidal, «Profe KingDarius». Estudiante de Ingeniería en E
 
 © 2026 Jean Carlos Espinoza Vidal. Uso educativo permitido; prohibido copiar, modificar o redistribuir sin autorización.
 
-Este repositorio presenta el proyecto y no incluye el código fuente. Los enunciados citados y la biblioteca Three.js pertenecen a sus respectivos autores.
+Este repositorio presenta el proyecto y no incluye el código fuente. Los exámenes pasados, los enunciados citados y la biblioteca Three.js pertenecen a sus respectivos autores.
